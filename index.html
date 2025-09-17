@@ -33,14 +33,19 @@
       font-size: 18px;
       margin-bottom: 10px;
     }
+    .table-wrapper {
+      overflow-x: auto;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
+      table-layout: fixed; /* keeps equal widths */
+      min-width: 600px; /* ensure two columns don't shrink too much */
     }
     td {
       vertical-align: top;
       padding: 10px 14px;
-      border: none; /* no borders */
+      border: none;
       width: 50%;
     }
     img {
@@ -54,9 +59,6 @@
       font-weight: 700;
       margin-bottom: 8px;
     }
-    @media (max-width: 900px) {
-      td { display: block; width: 100%; }
-    }
   </style>
 </head>
 <body>
@@ -66,44 +68,46 @@
       <h1>Patientenbeispiel: Intermediäre AMD vs. Subretinale Drusenoid Deposits (SDD)</h1>
     </header>
 
-    <table aria-label="Vergleichstabelle ohne Rahmen">
-      <tr>
-        <td>
-          <div class="cell-title">Patient 1</div>
-        </td>
-        <td>
-          <div class="cell-title">Patient 2</div>
-        </td>
-      </tr>
-      <tr>
-        <td>weiblich, 71.7 Jahre, intermediäre AMD</td>
-        <td>weiblich, 69.5 Jahre, intermediäre AMD mit SDD</td>
-      </tr>
-      <tr>
-        <td>
-          <img src="assets/bild1.png" alt="Bild 1 – Patient 1">
-        </td>
-        <td>
-          <img src="assets/bild4.png" alt="Bild 4 – Patient 2">
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <img src="assets/bild2.png" alt="Bild 2 – Patient 1">
-        </td>
-        <td>
-          <img src="assets/bild5.png" alt="Bild 5 – Patient 2">
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <img src="assets/bild3.png" alt="Bild 3 – Patient 1">
-        </td>
-        <td>
-          <img src="assets/bild6.png" alt="Bild 6 – Patient 2">
-        </td>
-      </tr>
-    </table>
+    <div class="table-wrapper">
+      <table aria-label="Vergleichstabelle ohne Rahmen">
+        <tr>
+          <td>
+            <div class="cell-title">Patient 1</div>
+          </td>
+          <td>
+            <div class="cell-title">Patient 2</div>
+          </td>
+        </tr>
+        <tr>
+          <td>weiblich, 71.7 Jahre, intermediäre AMD</td>
+          <td>weiblich, 69.5 Jahre, intermediäre AMD mit SDD</td>
+        </tr>
+        <tr>
+          <td>
+            <img src="assets/bild1.png" alt="Bild 1 – Patient 1">
+          </td>
+          <td>
+            <img src="assets/bild4.png" alt="Bild 4 – Patient 2">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <img src="assets/bild2.png" alt="Bild 2 – Patient 1">
+          </td>
+          <td>
+            <img src="assets/bild5.png" alt="Bild 5 – Patient 2">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <img src="assets/bild3.png" alt="Bild 3 – Patient 1">
+          </td>
+          <td>
+            <img src="assets/bild6.png" alt="Bild 6 – Patient 2">
+          </td>
+        </tr>
+      </table>
+    </div>
   </div>
 </body>
 </html>
