@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DOG_GA</title>
+  <style>
+    :root {
+      --bg: #000;
+      --fg: #fff;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 24px; /* body text size */
+      line-height: 1.35;
+    }
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 28px 22px 60px;
+    }
+    header h1 {
+      font-size: 28px; /* title size */
+      font-weight: 700; /* bold */
+      margin: 0 0 22px 0;
+    }
+    .meta {
+      opacity: 0.85;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    td {
+      vertical-align: top;
+      padding: 10px 14px;
+      border: none; /* no borders */
+      width: 50%;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+      margin: 10px 0 18px;
+    }
+    .cell-title {
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    @media (max-width: 900px) {
+      td { display: block; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="meta">Website: <strong>DOG_GA</strong></div>
+      <h1>Patientenbeispiel: Intermediäre AMD vs. Subretinale Drusenoid Deposits (SDD)</h1>
+    </header>
+
+    <table aria-label="Vergleichstabelle ohne Rahmen">
+      <tr>
+        <td>
+          <div class="cell-title">Patient 1</div>
+        </td>
+        <td>
+          <div class="cell-title">Patient 2</div>
+        </td>
+      </tr>
+      <tr>
+        <td>weiblich, 71.7 Jahre, intermediäre AMD</td>
+        <td>weiblich, 69.5 Jahre, intermediäre AMD mit SDD</td>
+      </tr>
+      <tr>
+        <td>
+          <img src="assets/bild1.png" alt="Bild 1 – Patient 1">
+        </td>
+        <td>
+          <img src="assets/bild4.png" alt="Bild 4 – Patient 2">
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <img src="assets/bild2.png" alt="Bild 2 – Patient 1">
+        </td>
+        <td>
+          <img src="assets/bild5.png" alt="Bild 5 – Patient 2">
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <img src="assets/bild3.png" alt="Bild 3 – Patient 1">
+        </td>
+        <td>
+          <img src="assets/bild6.png" alt="Bild 6 – Patient 2">
+        </td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>
